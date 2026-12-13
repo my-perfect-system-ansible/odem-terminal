@@ -23,3 +23,17 @@ argument_specs:
         required: false
         default: true
         description: Deploy system-wide alias files to /etc/bash_aliases.d/
+      bash_enable_completions:
+        type: bool
+        required: false
+        default: true
+        description: >-
+          Deploy system-wide bash completion files from the
+          mps-terminal-bash-aliases bash_completions.d folder to
+          /etc/bash_completions.d/ — sourced per interactive shell by the
+          mps bashrc after the bash-completion core
+      bash_completions_d_install_dir:
+        type: str
+        required: false
+        default: /etc/bash_completions.d
+        description: Target directory for the system-wide bash completions

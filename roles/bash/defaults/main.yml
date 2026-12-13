@@ -10,6 +10,7 @@ user_default_repo_dir_mps: /srv/repo/github/my-perfect-system/mps
 bash_enable_bash_completion: true
 bash_enable_fun_packages: true
 bash_enable_aliases: true
+bash_enable_completions: true
 
 # Regular configuration
 bash_fun_packages:
