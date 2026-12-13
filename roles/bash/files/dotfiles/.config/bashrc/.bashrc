@@ -89,6 +89,8 @@ export EDITOR=vim
 export LOCALESTR=en_US.UTF-8
 export SHELL=/bin/bash
 export SYSTEMD_PAGER="cat"
+# no cowsay fortunes on ansible-playbook runs
+export ANSIBLE_NOCOWS=1
 export LC_ALL="$LOCALESTR"
 export LC_LANG="$LOCALESTR"
 export LANG="$LOCALESTR"
