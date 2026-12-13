@@ -35,5 +35,7 @@ argument_specs:
       bash_completions_d_install_dir:
         type: str
         required: false
-        default: /etc/bash_completions.d
-        description: Target directory for the system-wide bash completions
+        default: /etc/bash_completion.d
+        description: >-
+          Target directory for the system-wide bash completions
+          (Fedora/Debian default — auto-sourced by the bash-completion core)

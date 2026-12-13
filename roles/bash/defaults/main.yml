@@ -34,6 +34,8 @@ bash_repos_dir: "{{ user_default_repo_dir_mps }}"
 bash_version: "main"
 
 # Target dir for the mps bash completions (mps-terminal-bash-aliases
-# bash_completions.d → sourced per interactive shell by the mps bashrc)
-bash_completions_d_install_dir: /etc/bash_completions.d
+# bash_completions.d → auto-sourced per interactive shell by the
+# bash-completion core compat mechanism — Fedora/Debian default dir,
+# non-dot filenames only)
+bash_completions_d_install_dir: /etc/bash_completion.d
 

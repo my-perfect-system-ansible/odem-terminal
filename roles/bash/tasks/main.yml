@@ -138,7 +138,7 @@
     mode: "{{ user_default_suid_mode }}"
   when: bash_enable_aliases | bool
 
-- name: Ensure /etc/bash_completions.d exists when completions enabled
+- name: Ensure /etc/bash_completion.d exists when completions enabled
   ansible.builtin.file:
     path: "{{ bash_completions_d_install_dir }}"
     state: directory
